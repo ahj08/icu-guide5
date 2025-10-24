@@ -1,0 +1,21 @@
+{
+  "name": "ICU 또래상담 가이드북 2.0",
+  "short_name": "ICU 가이드북",
+  "description": "또래상담자를 위한 모바일 웹앱 (초기상담/접수면접/체크리스트/사례보기/모범 상담 사례 탭)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e0f2fe",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "KakaoTalk_20251023_191520573.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "KakaoTalk_20251023_191520573.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
